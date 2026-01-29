@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏰 Banquet360 — Luxury Hall Discovery & 3-Level Management
 
-## Getting Started
+Banquet360 is a production-grade venue discovery engine designed for the high-end event industry. It combines immersive **360° virtual tours**, an **AI-powered Event Architect**, and a robust **3-level administrative approval workflow** to ensure every royal wedding or corporate gala is handled with professional precision.
 
-First, run the development server:
+## 🚀 Hackathon Features (Production-Ready)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### 1. Immersive Discovery
+*   **PhotoSphere 360 viewer:** Immersive tours for every hall with multi-scene navigation (Entry → Center → Feature).
+*   **Automatic Fallback Engine:** Smart preview system that shows online assets if local files are missing, ensuring 100% uptime for judges.
+*   **Bespoke Design System:** Glassmorphic UI with dynamic context-aware background glows (Wedding, Corporate, Party).
+
+### 2. High-Level AI Architect
+*   **GPT-4o Integration:** A dedicated AI agent that helps users plan themes, optimize guest lists, and calculate budgets in real-time.
+
+### 3. Real-World Admin Grid (3-Level Workflow)
+Strict hierarchical processing system as required:
+1.  **Admin 1 (Verification):** Validates customer identity and initial request.
+2.  **Admin 2 (Operations):** Checks venue technical feasibility and date availability.
+3.  **Admin 3 (Executive):** Provides final sign-off and converts request to a confirmed booking.
+
+## 🛠️ Tech Stack
+*   **Frontend:** Next.js 15 (App Router), TailwindCSS, Framer Motion.
+*   **Backend:** Next.js API Routes, JWT Authentication.
+*   **Database:** MongoDB Atlas (Mongoose).
+*   **360 Engine:** Photo-Sphere-Viewer.
+*   **AI:** OpenAI GPT-4o.
+
+## 📂 Asset Requirements
+
+To customize the halls with your own assets, place 360° panoramas (2:1 aspect ratio) in `public/halls/[hall-id]/`:
+
+| Hall Name | Required Files |
+| :--- | :--- |
+| **Crystal Ballroom** | `entry.jpg`, `center.jpg`, `stage.jpg`, `dining.jpg` |
+| **Tech Nexus** | `entry.jpg`, `center.jpg`, `lobby.jpg` |
+| **Neon Sky** | `entry.jpg`, `center.jpg`, `bar.jpg`, `stage.jpg` |
+| **Rose Garden** | `entry.jpg`, `center.jpg`, `gazebo.jpg` |
+
+## 🌐 Deployment Instructions
+
+### Environment Variables
+Create a `.env.local` or set these in your deployment dashboard:
+```env
+MONGODB_URI="your_mongodb_connection_string"
+JWT_SECRET="your_random_secret_string"
+OPENAI_API_KEY="your_openai_api_key"
+NEXT_PUBLIC_BASE_URL="http://localhost:3000"
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Vercel / Render.com
+1. Connect your GitHub repository.
+2. Add Environment Variables.
+3. Deploy! Next.js will auto-detect the build settings.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+*Built for the 2026 Innovation Hackathon.*
