@@ -45,6 +45,7 @@ MONGODB_URI="your_mongodb_connection_string"
 JWT_SECRET="your_random_secret_string"
 OPENAI_API_KEY="your_openai_api_key"
 NEXT_PUBLIC_BASE_URL="http://localhost:3000"
+ADMIN_SECRET_KEY="banquet360_secure_admin_key_2026"
 ```
 
 ### Vercel / Render.com
